@@ -18,11 +18,11 @@ Ingeniero en Informática con más de 5 años construyendo productos digitales e
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,spring,graphql,redis,rabbitmq" alt="Node.js, NestJS, Spring Boot, GraphQL, Redis, RabbitMQ" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,graphql,redis,rabbitmq" alt="Node.js, NestJS, Go, GraphQL, Redis, RabbitMQ" />
 
 **Mobile**
 
-<img src="https://skillicons.dev/icons?i=swift,react" alt="Swift, React Native" />
+<img src="https://skillicons.dev/icons?i=swift,react,ionic" alt="Swift, React Native, Ionic" />
 
 <sub>Swift / SwiftUI · React Native · Ionic</sub>
 
