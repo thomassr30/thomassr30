@@ -18,21 +18,21 @@ Ingeniero en Informática con más de 5 años construyendo productos digitales e
 
 **Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,graphql,redis,rabbitmq" alt="Node.js, NestJS, Go, GraphQL, Redis, RabbitMQ" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,spring,go,graphql,redis,rabbitmq" alt="Node.js, NestJS, Spring Boot, Go, GraphQL, Redis, RabbitMQ" />
 
 **Mobile**
 
-<img src="https://skillicons.dev/icons?i=swift,react,ionic" alt="Swift, React Native, Ionic" />
+<img src="https://skillicons.dev/icons?i=swift,kotlin,react" alt="Swift, Kotlin, React Native" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ionic/ionic-original.svg" alt="Ionic" height="48" />
 
-<sub>Swift / SwiftUI · React Native · Ionic</sub>
+<sub>Swift / SwiftUI · Kotlin · React Native · Ionic</sub>
 
 **Datos & Cloud**
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma,hibernate,docker,aws" alt="PostgreSQL, MySQL, MongoDB, Prisma, Hibernate, Docker, AWS" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,prisma,hibernate,docker,aws" alt="PostgreSQL, MySQL, MongoDB, Prisma, Hibernate, Docker, AWS" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" height="48" />
 
 **Herramientas**
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions" alt="Git, GitHub, GitHub Actions" />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions" alt="Git, GitHub, GitHub Actions" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuredevops/azuredevops-original.svg" alt="Azure DevOps" height="48" />
 
 <br>
 
