@@ -20,6 +20,7 @@ He liderado y desarrollado productos para el **sector público**, la **logístic
 - Arquitectura móvil offline-first con mapas, geolocalización y almacenamiento seguro.
 - API REST en Java y Spring Boot desplegada en Azure, junto con el frontend, para una plataforma orientada a jardines infantiles.
 - Desarrollo en .NET (ASP.NET Core) para un portal de trámites de vivienda y urbanismo.
+- Implementación de autenticación con ClaveÚnica, la identidad digital del Estado de Chile, para el acceso ciudadano a servicios públicos.
 - Sistemas full stack con datos en tiempo real para el Censo 2024.
 
 **🏢 Sector privado**
@@ -60,7 +61,7 @@ He liderado y desarrollado productos para el **sector público**, la **logístic
 
 ## 🏗️ Arquitectura y buenas prácticas
 
-DDD · Clean Architecture · Event-Driven · Design Systems · Microservicios · REST & GraphQL APIs · WebSockets · CI/CD · OAuth 2.0 · WebAuthn (Passkeys) · JWT · MFA
+DDD · Clean Architecture · Event-Driven · Design Systems · Microservicios · REST & GraphQL APIs · WebSockets · CI/CD · OAuth 2.0 · ClaveÚnica · WebAuthn (Passkeys) · JWT · MFA
 
 <br>
 
