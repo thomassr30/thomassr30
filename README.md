@@ -17,9 +17,9 @@ He liderado y desarrollado productos para el **sector público**, la **logístic
 **🏛️ Sector público**
 
 - Microservicios en Node.js y TypeScript con DDD por Bounded Context, RabbitMQ y Redis para una plataforma de laboratorios.
-- APIs REST en Java y Spring Boot desplegadas en Azure, con su capa de servicios y lógica de negocio.
 - Arquitectura móvil offline-first con mapas, geolocalización y almacenamiento seguro.
-- Frontend de una plataforma orientada a jardines infantiles y desarrollo en ASP.NET Core para un portal de trámites de vivienda y urbanismo.
+- API REST en Java y Spring Boot desplegada en Azure, junto con el frontend, para una plataforma orientada a jardines infantiles.
+- Desarrollo en .NET (ASP.NET Core) para un portal de trámites de vivienda y urbanismo.
 - Sistemas full stack con datos en tiempo real para el Censo 2024.
 
 **🏢 Sector privado**
@@ -66,7 +66,15 @@ DDD · Clean Architecture · Event-Driven · Design Systems · Microservicios ·
 
 ## 🚒 Proyecto propio: SISCOB
 
-Plataforma de gestión para cuerpos de bomberos de Chile, con aplicación web y apps nativas para iOS y Android publicadas en App Store y Google Play. El backend está construido en NestJS y PostgreSQL con DDD y Clean Architecture, y un control plane en Go administra una API por cada cuerpo de bomberos.
+Plataforma de gestión para cuerpos de bomberos de Chile, con aplicación web y apps nativas para iOS y Android publicadas en App Store y Google Play. La app incluye escaneo 3D de espacios, con plano 2D y 3D, para la investigación de incendios. El backend está construido en NestJS y PostgreSQL con DDD y Clean Architecture, y un control plane en Go administra una API por cada cuerpo de bomberos.
+
+<p align="center">
+  <img src="https://www.siscob.cl/screenshots/devices-2026-10.webp" alt="App móvil de SISCOB: inicio del voluntario y asistencia del año" height="320" />
+  &nbsp;&nbsp;
+  <img src="https://www.siscob.cl/escaneo/modelo-3d.webp" alt="Modelo 3D de un recinto escaneado con la app de SISCOB" height="320" />
+</p>
+
+<p align="center"><sub>App móvil con inicio del voluntario y asistencia · Escaneo 3D para la investigación de incendios</sub></p>
 
 [siscob.cl](https://siscob.cl)
 
