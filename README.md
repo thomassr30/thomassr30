@@ -67,7 +67,7 @@ DDD · Clean Architecture · Event-Driven · Design Systems · Microservicios ·
 
 ## 🚒 Proyecto propio: SISCOB
 
-Plataforma de gestión para cuerpos de bomberos de Chile, con aplicación web y apps nativas para iOS y Android publicadas en App Store y Google Play. La app incluye escaneo 3D de espacios, con plano 2D y 3D, para la investigación de incendios. El backend está construido en NestJS y PostgreSQL con DDD y Clean Architecture, y un control plane en Go administra una API por cada cuerpo de bomberos.
+Plataforma de gestión para cuerpos de bomberos de Chile, con aplicación web y una app móvil en React Native con módulos nativos en Swift y Kotlin, publicada en App Store y Google Play. La app incluye escaneo 3D de espacios, con plano 2D y 3D, para la investigación de incendios. El backend está construido en NestJS y PostgreSQL con DDD y Clean Architecture, y un control plane en Go administra una API por cada cuerpo de bomberos.
 
 <p align="center">
   <img src="https://www.siscob.cl/screenshots/devices-2026-10.webp" alt="App móvil de SISCOB: inicio del voluntario y asistencia del año" height="320" />
