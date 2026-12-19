@@ -4,9 +4,31 @@
 
 ### Senior Full Stack & Mobile Developer
 
-Ingeniero en Informática con más de 5 años construyendo productos digitales end-to-end: arquitecturas backend en microservicios con Node.js y NestJS, frontends escalables con Angular y React, y aplicaciones móviles nativas en Swift junto con soluciones multiplataforma en React Native. Integro además soluciones de Inteligencia Artificial con agentes multi-modelo dentro de flujos de producto.
+Ingeniero en Informática con más de 6 años construyendo productos digitales end-to-end, hoy como Backend Tech Lead. Diseño arquitecturas de microservicios con Node.js, NestJS, Go y Spring Boot, desarrollo frontends escalables con Angular y React, y construyo aplicaciones móviles nativas en Swift y Kotlin junto con soluciones multiplataforma en React Native. Integro además soluciones de Inteligencia Artificial con agentes multi-modelo dentro de flujos de producto.
 
 </div>
+
+<br>
+
+## 💼 Experiencia
+
+He liderado y desarrollado productos para el **sector público**, la **logística portuaria** y **empresas privadas**, en roles de Backend Tech Lead, Frontend Lead y Full Stack & Mobile Developer.
+
+**🏛️ Sector público**
+
+- Microservicios en Node.js y TypeScript con DDD por Bounded Context, RabbitMQ y Redis para una plataforma de laboratorios.
+- APIs REST en Java y Spring Boot desplegadas en Azure, con su capa de servicios y lógica de negocio.
+- Arquitectura móvil offline-first con mapas, geolocalización y almacenamiento seguro.
+- Frontend de una plataforma orientada a jardines infantiles y desarrollo en ASP.NET Core para un portal de trámites de vivienda y urbanismo.
+- Sistemas full stack con datos en tiempo real para el Censo 2024.
+
+**🏢 Sector privado**
+
+- Aplicación web y microservicios GraphQL en Google Cloud construidos desde cero, en reemplazo de un sistema legacy.
+- Autenticación con OAuth 2.0 y Passkeys (WebAuthn) para proteger acciones críticas en la venta nacional e internacional de giftcards, con integración de pasarelas de pago.
+- Sistemas críticos en tiempo real para operaciones portuarias.
+- Adopción de microfrontends y de un design system reutilizable entre equipos, junto con mentoring a desarrolladores junior y code reviews.
+- Funcionalidades web y móviles orientadas a la retención y la experiencia del cliente.
 
 <br>
 
@@ -42,11 +64,21 @@ DDD · Clean Architecture · Event-Driven · Design Systems · Microservicios ·
 
 <br>
 
+## 🚒 Proyecto propio: SISCOB
+
+Plataforma de gestión para cuerpos de bomberos de Chile, con aplicación web y apps nativas para iOS y Android publicadas en App Store y Google Play. El backend está construido en NestJS y PostgreSQL con DDD y Clean Architecture, y un control plane en Go administra una API por cada cuerpo de bomberos.
+
+[siscob.cl](https://siscob.cl)
+
+<br>
+
 ## 🎓 Formación
 
 - Ingeniería en Informática — Duoc UC
 - Ingeniería Civil Industrial — Universidad Viña del Mar *(en curso)*
 - Certificación Profesional Scrum Master (SMPC®) — CertiProf
+
+**Idiomas:** español nativo · inglés intermedio
 
 <br>
 
